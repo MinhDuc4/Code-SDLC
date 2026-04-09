@@ -1,0 +1,31 @@
+:root { --red: #be1e2d; --gray: #666; }
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: sans-serif; }
+
+/* Header chuẩn theo image_43e767.jpg */
+header { padding: 15px 0; border-bottom: 1px solid #eee; background: #fff; }
+.container { max-width: 1200px; margin: 0 auto; padding: 0 15px; }
+.header-top { display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px; }
+
+.logo h1 { font-size: 26px; color: var(--red); font-weight: bold; text-transform: uppercase; }
+.logo span { color: #333; font-weight: normal; }
+
+.search-bar { flex: 0 1 600px; }
+.search-bar input { width: 100%; padding: 10px 25px; border-radius: 30px; border: 1px solid #eee; background: #f9f9f9; outline: none; }
+
+.user-link { font-size: 14px; color: var(--gray); }
+.user-link b { color: var(--red); }
+
+/* Menu chuẩn (image_430d29.png) */
+nav { display: flex; justify-content: center; gap: 40px; }
+nav a { text-decoration: none; color: #555; font-size: 14px; font-weight: 500; text-transform: uppercase; }
+nav a.active { color: var(--red); border-bottom: 2px solid var(--red); }
+
+/* Grid sản phẩm */
+.content { padding: 40px 0; text-align: center; }
+.title { font-size: 22px; text-transform: uppercase; margin-bottom: 30px; display: inline-block; border-bottom: 2px solid var(--red); padding-bottom: 5px; }
+.grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 25px; }
+.card { border: 1px solid #eee; border-radius: 10px; overflow: hidden; padding-bottom: 20px; }
+.img-box { width: 100%; height: 200px; }
+.img-box img { width: 100%; height: 100%; object-fit: cover; }
+.price { color: var(--red); font-weight: bold; font-size: 18px; margin: 10px 0; }
+.btn { background: var(--red); color: #fff; border: none; padding: 10px 25px; border-radius: 30px; font-weight: bold; cursor: pointer; }
